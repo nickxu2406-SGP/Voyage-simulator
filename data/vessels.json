@@ -1,0 +1,47 @@
+[
+  {
+    "name": "CUL CHAMPION",
+    "type": "Container",
+    "hire": 28000,
+    "teu": 1800,
+    "speed": 18,
+    "bunkerConsumption": 35,
+    "mgoAvailable": true
+  },
+  {
+    "name": "CUL GLORY", 
+    "type": "Container",
+    "hire": 32000,
+    "teu": 2100,
+    "speed": 19,
+    "bunkerConsumption": 40,
+    "mgoAvailable": true
+  },
+  {
+    "name": "CUL HONOR",
+    "type": "Container",
+    "hire": 25000,
+    "teu": 1700,
+    "speed": 17,
+    "bunkerConsumption": 32,
+    "mgoAvailable": false
+  },
+  {
+    "name": "CUL SPIRIT",
+    "type": "Container",
+    "hire": 35000,
+    "teu": 2400,
+    "speed": 20,
+    "bunkerConsumption": 45,
+    "mgoAvailable": true
+  },
+  {
+    "name": "CUL FORTUNE",
+    "type": "Container",
+    "hire": 22000,
+    "teu": 1500,
+    "speed": 16,
+    "bunkerConsumption": 28,
+    "mgoAvailable": false
+  }
+]
